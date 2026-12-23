@@ -429,11 +429,11 @@ The normal install flow uses working co-op defaults. Eclipse requests the built-
 
 ### Co-op with this PC as one of the two
 
-In Eclipse 1.3.7, the Windows or Linux PC running Eclipse can be one of the two co-op PCs. Its game runs on its own display, shown directly in its half of the Eclipse window; only the other PC is streamed. Move the mouse across the divider to control the other PC. Linux needs GNOME or KDE Plasma on Wayland for this mode; other desktops and X11 keep the older streaming-to-itself path.
+Since Eclipse 1.3.7, the Windows or Linux PC running Eclipse can be one of the two co-op PCs. Its game runs on its own display, shown directly in its half of the Eclipse window; only the other PC is streamed. Move the mouse across the divider to control the other PC. Linux needs GNOME or KDE Plasma on Wayland for this mode; other desktops and X11 keep the older streaming-to-itself path.
 
-Install Umbra 0.5.1 on Windows or Umbra 0.5.3 on Linux on the gaming PCs, and Eclipse 1.3.7 on the PC where you play. Keep Umbra running on this PC; it does not need to be paired with itself. Pair the other PC and check an ordinary stream from it first. Open Co-op, choose this PC and the other PC, select the layout and assign controllers.
+Install Umbra 0.5.4 on Windows or Umbra 0.5.3 on Linux on the gaming PCs, and Eclipse 1.3.8 on the PC where you play. Keep Umbra running on this PC; it does not need to be paired with itself. Pair the other PC and check an ordinary stream from it first. Open Co-op, choose this PC and the other PC, select the layout and assign controllers.
 
-Controllers assigned to the other PC are kept away from this PC’s games. On Windows, Umbra 0.5.1 supplies the required driver and Eclipse offers to restart apps that already had the controller open. On Linux, Eclipse takes exclusive access to the controller without an extra driver; programs reading PlayStation or Switch devices directly can still see them, and Eclipse identifies those programs.
+Controllers assigned to the other PC are kept away from this PC’s games. On Windows, Umbra supplies the required driver and Eclipse offers to restart apps that already had the controller open. On Linux, Eclipse takes exclusive access to the controller without an extra driver; programs reading PlayStation or Switch devices directly can still see them, and Eclipse identifies those programs.
 
 On Windows, approve Eclipse’s administrator prompt once per co-op session. On Linux, allow the desktop’s input-capture request (Share on GNOME, Allow on KDE); approve the shortcut request when it first appears. Keep the games in their respective halves.
 

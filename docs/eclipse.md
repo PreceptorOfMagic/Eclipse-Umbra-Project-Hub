@@ -11,13 +11,13 @@ Eclipse’s additions use AI-assisted coding. [About the development process.](d
 [Choose your download](#downloads) · [Explore the Project Hub](../README.md) · [Eclipse repository](https://github.com/PreceptorOfMagic/Eclipse)
 
 <!-- generated:release:start -->
-## Latest release · 15 November 2026
+## Latest release · 23 December 2026
 
-**Eclipse 1.3.7 · Umbra 0.5.1 Windows / 0.5.3 Linux**
+**Eclipse 1.3.8 · Umbra 0.5.4 Windows / 0.5.3 Linux**
 
-Your PC can now be one of the two co-op players. Its half runs locally; only the other PC is streamed. Plus update notices, streaming tips and up to 16 controllers per stream.
+Co-op now works when one of the PCs has Intel graphics, instead of showing only the other PC. Umbra for Windows sets up reliably on PCs where it stopped before, and can repair a failed installation.
 
-[Choose your setup](https://preceptorofmagic.github.io/Eclipse-Umbra-Project-Hub/setup.html#choose-setup) · [Co-op with this PC](installation.md#coop-this-pc) · [Eclipse release notes](https://github.com/PreceptorOfMagic/Eclipse/releases/tag/eclipse-v1.3.7) · [Umbra Windows](https://github.com/PreceptorOfMagic/Umbra/releases/tag/umbra-v0.5.1) · [Umbra Linux](https://github.com/PreceptorOfMagic/Umbra/releases/tag/umbra-linux-v0.5.3)
+[Choose your setup](https://preceptorofmagic.github.io/Eclipse-Umbra-Project-Hub/setup.html#choose-setup) · [Co-op with this PC](installation.md#coop-this-pc) · [Eclipse release notes](https://github.com/PreceptorOfMagic/Eclipse/releases/tag/eclipse-v1.3.8) · [Umbra Windows](https://github.com/PreceptorOfMagic/Umbra/releases/tag/umbra-v0.5.4) · [Umbra Linux](https://github.com/PreceptorOfMagic/Umbra/releases/tag/umbra-linux-v0.5.3)
 <!-- generated:release:end -->
 
 <a name="downloads"></a>
