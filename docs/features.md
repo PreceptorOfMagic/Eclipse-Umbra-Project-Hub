@@ -42,7 +42,7 @@ Eclipse requests Umbra’s built-in Co-op Pane at the required size. Windows see
 
 #### Pair-aware encoder selection
 
-Known NVIDIA pairs use the native HEVC route. For every other pair of NVIDIA, AMD and Intel graphics, both hosts use the custom GPU HEVC path so their encoded structures match. Intel needs Eclipse 1.3.8 and Umbra 0.5.4 for Windows; it was tested with an Intel HD 615 and an NVIDIA card, where the 2016 Intel chip managed about 7 pictures per second for half of a 4K screen. Two physical AMD hosts, and AMD with Intel, have not been tested on the project rig. Required encoder components must be included on both hosts. Umbra 0.5.4 for Windows reports its graphics card make; for other hosts the first co-op launch asks once.
+Known NVIDIA pairs use the native HEVC route. For every other pair of NVIDIA, AMD and Intel graphics, both hosts use the custom GPU HEVC path so their encoded structures match. Intel needs Eclipse 1.3.8 and Umbra 0.5.4 for Windows; it was tested with an Intel HD 615 and an NVIDIA card. It works, but that small 2016 chip encodes only about 10 pictures per second for half of a 1080p screen, which is too slow to play; newer Intel graphics have not been measured. Two physical AMD hosts, and AMD with Intel, have not been tested on the project rig. Required encoder components must be included on both hosts. Umbra 0.5.4 for Windows reports its graphics card make; for other hosts the first co-op launch asks once.
 
 [How compressed-frame composition works](development.md#composition)
 
