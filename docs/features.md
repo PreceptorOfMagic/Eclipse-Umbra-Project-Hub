@@ -40,6 +40,10 @@ Choose two Umbra PCs and a layout. On a TV or separate client, each PC sends its
 
 Eclipse requests Umbra’s built-in Co-op Pane at the required size. Windows sees a pane-sized virtual desktop, rather than having half of a full desktop cut off. The pane is managed by the co-op session and normally hidden from ordinary app editing. You should not need to create an application or change hidden host settings.
 
+#### Choose what co-op opens
+
+Since Eclipse 1.3.8, the co-op screen has an App row. Open the same app on both PCs, or a different one on each, such as Steam Big Picture or a game. The apps are the ones each PC already offers for ordinary streaming. “Co-op desktop” opens the plain desktop, as before.
+
 #### Pair-aware encoder selection
 
 Known NVIDIA pairs use the native HEVC route. For every other pair of NVIDIA, AMD and Intel graphics, both hosts use the custom GPU HEVC path so their encoded structures match. Intel needs Eclipse 1.3.8 and Umbra 0.5.4 for Windows; it was tested with an Intel HD 615 and an NVIDIA card. It works, but that small 2016 chip encodes only about 10 pictures per second for half of a 1080p screen, which is too slow to play; newer Intel graphics have not been measured. Two physical AMD hosts, and AMD with Intel, have not been tested on the project rig. Required encoder components must be included on both hosts. Umbra 0.5.4 for Windows reports its graphics card make; for other hosts the first co-op launch asks once.
@@ -123,6 +127,12 @@ Co-op receives stereo audio from each host. Play the shared mix through the clie
 #### Return the host to its real speakers
 
 Umbra remembers the playback endpoint before switching to streaming audio and restores it after the session. Recovery also handles a display’s audio device returning late or being recreated by Windows under a different identity, reducing the chance of a PC being left on silent virtual speakers.
+
+#### Set a PC’s volume while you stream
+
+Set how loud a PC is while you stream from it, and single programs on it, such as a chat program at 30%. Open it in Settings → Host Settings, or hold OK (or the mouse button) on a computer in the list. Umbra puts the PC’s own levels back when the stream ends. This needs Eclipse 1.3.8 and Umbra 0.5.4 for Windows.
+
+**Tradeoffs.** A program closed before the stream ends keeps its streaming volume on that audio device until you change it in Windows’ volume mixer. Volume with sound playing on the PC’s own speakers has not been tested.
 
 #### Play shared sounds once
 
