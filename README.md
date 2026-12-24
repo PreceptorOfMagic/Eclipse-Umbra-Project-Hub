@@ -130,12 +130,12 @@ Compatibility and test coverage as of October 2026:
 | Windows client | Windows 11 x64 on the Radeon RX Vega test PC; D3D11VA hardware decode | **Tested.** Standard and co-op sessions, diagnostics and recovery have been exercised. | Windows 10, Windows on ARM, Intel-only clients, other GPU generations and broader decoder/driver combinations remain unverified. |
 | Linux client | x86_64 Ubuntu 26.04 on one PC at the TV: AMD Radeon RX Vega (VA-API; GNOME, KDE Plasma on Wayland and X11) and NVIDIA RTX 2060 SUPER (NVDEC; GNOME). Flatpak install also on Ubuntu, Fedora 44, openSUSE Tumbleweed, Arch and Debian 13 under WSL | **Tested.** 4K60 streams with no lost packets and two-PC co-op on both cards, with development builds of the 1.3.6 Linux changes. | Intel graphics, NVIDIA on KDE Plasma or X11, and wlroots desktops such as Hyprland are untested. |
 | NVIDIA SHIELD client | NVIDIA SHIELD TV (2019), SHIELD Experience 9 / Android 11 | **Tested.** Standard streaming and two-host co-op, with the SHIELD remote and Xbox and Nintendo Switch Pro controllers. | Other SHIELD models need community testing. Other Android TV and Google TV devices are untested and unsupported. Co-op sound runs about 35 ms later than on the other clients for now. |
-| Umbra hosts | Windows 11 x64; NVIDIA RTX 4070, NVIDIA RTX 3070 and AMD Radeon RX Vega systems | **Tested.** Single-host streaming and host diagnostics work across the project systems. | Windows 10, Windows Server, Windows on ARM, Intel Arc/iGPU hosts and newer AMD generations need coverage. |
+| Umbra hosts | Windows 11 x64; NVIDIA RTX 4070, RTX 3070, RTX 2060 SUPER and AMD Radeon RX Vega systems. Windows 10 22H2; NVIDIA RTX 2060 SUPER and Intel HD 615 | **Tested.** Single-host streaming and host diagnostics work across the project systems. | Windows Server, Windows on ARM, newer Intel graphics and newer AMD generations need coverage. |
 | Umbra Linux hosts | Flatpak with KDE Plasma and GNOME on Wayland on Ubuntu 26.04 and 26.10, Fedora 44 and 45 and openSUSE Tumbleweed (AMD Radeon RX Vega, Umbra 0.5.2); Ubuntu 26.04 also on an NVIDIA RTX 2060 SUPER (Umbra 0.5.1) | **Tested.** Ordinary streaming, a virtual display for each stream, co-op with a Windows host, and HDR with the KWin/Mutter extras. The only AMD card tested, a 2017 RX Vega, is limited by its encoder (about 60 fps at 4K, the same on Windows); its age is the likely limit. | Other distributions and desktop versions (Arch Linux and CachyOS: the test PC cannot start them with its Secure Boot setup), NVIDIA with Umbra 0.5.2, newer AMD GPUs, Intel GPUs, multi-GPU PCs and two Linux hosts in one co-op session. X11 desktops stream only (no co-op or HDR); wlroots desktops and COSMIC are unsupported. |
 | NVIDIA + NVIDIA co-op | RTX 4070 + RTX 3070, Windows 11; 10-bit HEVC/HDR path | **Measured.** Two-host co-op has been used and measured on the primary rig. | Other NVIDIA architectures, driver branches, resolutions and refresh rates need reports. |
 | NVIDIA + AMD co-op | RTX 4070 / RTX 3070 + Radeon RX Vega, Windows 11; custom GPU HEVC co-op path | **Measured.** Live mixed-vendor co-op has been demonstrated. | Fast-motion image quality and high-bitrate stability remain active work. Newer AMD encoders, HDR and longer sessions need coverage. |
 | AMD + AMD co-op | No second AMD host is available on the project rig | **Needs testing.** The code path exists but this pairing has not been run on two physical AMD hosts. | AMD × AMD is a priority community test, especially RDNA-era GPUs and HDR-capable hardware. |
-| Intel and mixed Intel co-op | No representative Intel host pair in the project rig | **Needs testing.** Standard host encoder support does not establish Intel co-op support. These co-op combinations are not verified. | Intel × Intel, Intel × NVIDIA and Intel × AMD reports are needed. |
+| Intel and mixed Intel co-op | Intel HD 615 (Windows 10, Umbra 0.5.4) + RTX 4070 (Windows 11); custom GPU HEVC co-op path | **Tested.** Both halves are joined, and disconnecting and resuming works. The HD 615 manages about 10 pictures per second for half of a 1080p screen, too slow to play. | Newer Intel graphics, Intel × Intel and Intel × AMD reports are needed. |
 
 ### Try it outside the tested matrix.
 
@@ -378,6 +378,18 @@ Eclipse can now run on one of the two co-op PCs: on Windows, and on Linux with G
 - **Tokens processed:** 2,395,374,457
 - **Models:** `claude-fable-5-2`, `claude-opus-5-5`
 <!-- activity:history-this-pc:end -->
+
+</details>
+
+<a name="history-intel"></a>
+
+<details>
+
+<summary>December · A report from Windows 10 and Intel graphics — Setup failures, co-op with Intel graphics, choosing the co-op app and volume while streaming</summary>
+
+### 24 December · Eclipse 1.3.8 and Umbra 0.5.4 for Windows
+
+A user’s report led to this release: Umbra 0.5.1 would not install on their Windows 10 PC, and co-op showed only one of their two PCs. The setup messages could be reproduced only with Windows Management Instrumentation switched off, so setup no longer uses it for Umbra’s service, and it can repair a failed installation. Co-op with one Intel PC could not join the two halves and said nothing; the shared encoder now accepts Intel, and Eclipse says why when a start fails. New in Eclipse: choosing the app co-op opens on each PC, and setting a PC’s volume while streaming from it.
 
 </details>
 

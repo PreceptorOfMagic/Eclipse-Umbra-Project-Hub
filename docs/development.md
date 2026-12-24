@@ -771,6 +771,22 @@ Eclipse 1.3.7’s Windows, Linux and source packages were built from the release
 
 </details>
 
+<a name="detail-intel"></a>
+
+<details>
+
+<summary>December · A report from Windows 10 and Intel graphics</summary>
+
+### 24 December · Eclipse 1.3.8 and Umbra 0.5.4 for Windows
+
+A user’s report led to this release: Umbra 0.5.1 would not install on their Windows 10 PC, and co-op showed only one of their two PCs. The setup messages could be reproduced only with Windows Management Instrumentation switched off, so setup no longer uses it for Umbra’s service, and it can repair a failed installation. Co-op with one Intel PC could not join the two halves and said nothing; the shared encoder now accepts Intel, and Eclipse says why when a start fails. New in Eclipse: choosing the app co-op opens on each PC, and setting a PC’s volume while streaming from it.
+
+The Intel fault was two makes of encoder producing structures that cannot share one picture. Both hosts now run Umbra’s own encoder on the graphics card for every pair with an AMD or Intel card, and Eclipse compares the two streams at the first picture and ends the start with the reason if they do not match. On an Intel HD 615 the encoder’s programs take over 20 seconds to compile the first time, longer than a client waits for a picture, so Umbra prepares them in the background when it starts.
+
+Microsoft Defender flagged some builds of the installer as `Bearfoos.A!ml`. Nine nearly identical installers, eight of them each changed in one way, were installed again and again on Windows 10 and 11: the unchanged one stayed clean and one that did less was flagged at once on both, so the verdict belongs to the single file and not to a step of setup. The released installer passed all 23 installations, spread over both systems. Setup now names its publisher and version and what it adds, starts the signed driver installers directly, no longer changes the system PATH, and leaves an unchanged virtual display driver alone on an update. Not tested: Intel with AMD, newer Intel graphics, and choosing apps with controllers or the vertical split.
+
+</details>
+
 <a name="open-work"></a>
 
 ## Useful work starts with a reproducible gap.
